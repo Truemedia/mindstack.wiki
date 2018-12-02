@@ -4,7 +4,7 @@
 You will need a functioning Lowbot instance on your development machine using another skillset, to confirm that you have a bot instance ready to attach the skillset you are developing.
 
 Also you will need a new git repo setup with the naming scheme being \<skillset-name\>**-skillset**
-<br />(eg [lowbot-discord](https://www.npmjs.com/package/lowbot-discord))
+<br />(eg [basic-skillset](https://www.npmjs.com/package/basic-skillset))
 
 Finally you will need some development knowledge or documentation of the type of skill you are planning to integrate with (if supported).
 
