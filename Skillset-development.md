@@ -11,6 +11,15 @@ Finally you will need some development knowledge or documentation of the type of
 ## Boilerplate
 You can generate boilerplate code for a skillset by using the [[Official generator]]. This will be enough to get you started on writing your own code.
 
+### Configuration
+Configuration
+
+### Data
+Data
+
+### Code
+Code
+
 ## Tags (Skip if using generator)
 Make sure to include the following tags (if your skillset is [public](https://www.npmjs.com/search?q=lowbot%20skillset)) under the **keywords** section of your **package.json**:
 
