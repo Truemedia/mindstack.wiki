@@ -4,7 +4,7 @@
 You will need a functioning Lowbot instance on your development machine, to confirm that you have a bot instance ready to attach the lexicon you are developing.
 
 Also you will need a new git repo setup with the naming scheme being \<lexicon-name\>-**lex**
-<br />(eg [lowbot-discord](https://www.npmjs.com/package/lowbot-discord))
+<br />(eg [salutation-lex](https://www.npmjs.com/package/salutation-lex))
 
 Finally you will need some development knowledge or documentation of the lexicon you are planning to integrate with (if supported).
 
