@@ -11,7 +11,7 @@ Finally you will need some development knowledge or documentation of the lexicon
 ## Boilerplate
 You can generate boilerplate code for a lexicon by using the [[Official generator]]. This will be enough to get you started on writing your own code.
 
-## Tags
+## Tags (Skip if using generator)
 Make sure to include the following tags (if your lexicon is [public](https://www.npmjs.com/search?q=lexicon%20lemme-lex)) under the **keywords** section of your **package.json**:
 
 - lexicon
