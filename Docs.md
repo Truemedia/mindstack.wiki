@@ -1,4 +1,5 @@
 # Documentation for Lowbot
+Welcome to the documentation for lowbot. We try to put as much information out there to make working with the project a dream. If you find anything missing or broken open a new issue and we will correct it.
 
 ## Adapters
 - [Existing adapters](https://github.com/Truemedia/lowbot#adapters) (linked from docs)
@@ -7,15 +8,15 @@
 
 ## Lexicon
 - [Existing lexicon](https://github.com/Truemedia/lowbot#lexicon) (linked from docs)
-- Existing lexicon (tagged on npm)
+- [Existing lexicon](https://www.npmjs.com/search?q=lexicon%20lemme-lex) (tagged on npm)
 - Lexicon development
 
 ## Payment providers
 - [Existing payment providers](https://github.com/Truemedia/lowbot#payment-providers) (linked from docs)
-- Existing payment providers (tagged on npm)
+- [Existing payment providers](https://www.npmjs.com/search?q=payment-provider%20abstraction) (tagged on npm)
 - Payment provider development
 
 ## Skillsets
 - [Existing skillsets](https://github.com/Truemedia/lowbot#skillsets) (linked from docs)
-- Existing skillsets (tagged on npm)
+- [Existing skillsets](https://www.npmjs.com/search?q=lowbot%20skillset) (tagged on npm)
 - Skillset development
