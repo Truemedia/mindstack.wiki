@@ -1,7 +1,7 @@
 # Documentation for Lowbot
 Welcome to the documentation for lowbot.
 
-We try to put as much information out there to make working with the project easy and approachable.
+This documentation provides all the information to make working with the project easy and approachable.
 
 If you find anything missing or broken open a new issue and we will correct it.
 
