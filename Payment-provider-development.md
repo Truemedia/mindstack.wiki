@@ -3,13 +3,13 @@
 ## Tags
 Make sure to include the following tags (if your payment provider is public) under the **keywords** section of your **package.json**:
 
-- lowbot
-- adapter
+- payment-provider
+- abstraction
 
 Example
 ```json
 "keywords": [
-    "lowbot",
-    "adapter"
+    "payment-provider",
+    "abstraction"
   ],
 ```
