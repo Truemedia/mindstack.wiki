@@ -11,6 +11,15 @@ Finally you will need some development knowledge or documentation of the service
 ## Boilerplate
 You can generate boilerplate code for a payment provider by using the [[Official generator]]. This will be enough to get you started on writing your own code.
 
+### Configuration
+Configuration in a payment provider is required to allow the user to enter credentials or settings via the env file
+
+### Data
+Data
+
+### Code
+Code
+
 ## Tags (Skip if using generator)
 Make sure to include the following tags (if your payment provider is [public](https://www.npmjs.com/search?q=payment-provider%20abstraction)) under the **keywords** section of your **package.json**:
 
