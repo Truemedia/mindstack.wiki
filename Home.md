@@ -1,1 +1,3 @@
-Welcome to the lowbot wiki!
+Welcome to the Lowbot wiki!
+
+See the [[Docs]] here
