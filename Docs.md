@@ -3,7 +3,7 @@ Welcome to the documentation for lowbot. We try to put as much information out t
 
 ## Adapters
 - [Existing adapters](https://github.com/Truemedia/lowbot#adapters) (linked from docs)
-- Existing adapters (tagged on npm)
+- [Existing adapters](https://www.npmjs.com/search?q=lowbot%20adapter) (tagged on npm)
 - Adapter development
 
 ## Lexicon
