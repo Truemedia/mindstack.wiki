@@ -11,16 +11,19 @@ Development for lowbot depends on the feature and functionality you want to impl
     - [Tagged on npm](https://www.npmjs.com/search?q=lowbot%20adapter)
 
 ## Lexicon
-- [Existing lexicon](https://github.com/Truemedia/lowbot#lexicon) (linked from docs)
-- [Existing lexicon](https://www.npmjs.com/search?q=lexicon%20lemme-lex) (tagged on npm)
-- [[Lexicon development]]
+- [[Development|Lexicon development]]
+- Existing lexicon
+    - [Linked from docs](https://github.com/Truemedia/lowbot#lexicon)
+    - [Tagged on npm](https://www.npmjs.com/search?q=lexicon%20lemme-lex)
 
 ## Payment providers
-- [Existing payment providers](https://github.com/Truemedia/lowbot#payment-providers) (linked from docs)
-- [Existing payment providers](https://www.npmjs.com/search?q=payment-provider%20abstraction) (tagged on npm)
-- [[Payment provider development]]
+- [[Development|Payment provider development]]
+- Existing payment providers
+    - [Linked from docs](https://github.com/Truemedia/lowbot#payment-providers)
+    - [Tagged on npm](https://www.npmjs.com/search?q=payment-provider%20abstraction)
 
 ## Skillsets
-- [Existing skillsets](https://github.com/Truemedia/lowbot#skillsets) (linked from docs)
-- [Existing skillsets](https://www.npmjs.com/search?q=lowbot%20skillset) (tagged on npm)
-- [[Skillset development]]
+- [[Development|Skillset development]]
+- Existing skillsets
+    - [Linked from docs](https://github.com/Truemedia/lowbot#skillsets)
+    - [Tagged on npm](https://www.npmjs.com/search?q=lowbot%20skillset) 
