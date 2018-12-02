@@ -1,5 +1,9 @@
 # Documentation for Lowbot
-Welcome to the documentation for lowbot. We try to put as much information out there to make working with the project a dream. If you find anything missing or broken open a new issue and we will correct it.
+Welcome to the documentation for lowbot.
+
+We try to put as much information out there to make working with the project easy and approachable.
+
+If you find anything missing or broken open a new issue and we will correct it.
 
 ## Development
 Development for lowbot depends on the feature and functionality you want to implement. Take a look at existing code to see if something matches your needs or if not click the links for the development specific article you need:
