@@ -7,7 +7,7 @@ Development for lowbot depends on the feature and functionality you want to impl
 ## Adapters
 - [Existing adapters](https://github.com/Truemedia/lowbot#adapters) (linked from docs)
 - [Existing adapters](https://www.npmjs.com/search?q=lowbot%20adapter) (tagged on npm)
-- Adapter development
+- [[Adapter development]]
 
 ## Lexicon
 - [Existing lexicon](https://github.com/Truemedia/lowbot#lexicon) (linked from docs)
