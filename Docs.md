@@ -5,6 +5,9 @@ This document provides all the information to make working with the project easy
 
 If you find anything missing or broken open a new issue and we will correct it.
 
+## Worflow
+- [[The full process]]
+
 ## Development
 Development for lowbot depends on the feature and functionality you want to implement. Take a look at existing code to see if something matches your needs or if not click the links for the development specific article you need:
 
