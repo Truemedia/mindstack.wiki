@@ -14,7 +14,7 @@ Using either of these plugins you should be able to get away with creating a fil
 ```js
 {
   "pfp": "https://via.placeholder.com/150",
-  "givenName": "Bot",
+  "givenName": "My Bot",
 }
 ```
 
