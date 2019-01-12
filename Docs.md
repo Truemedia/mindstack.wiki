@@ -18,7 +18,7 @@ Development for lowbot depends on the feature and functionality you want to impl
     - [Tagged on npm](https://www.npmjs.com/search?q=lowbot%20adapter)
 
 ## Characters
-- [[Development|Adapter Development]]
+- [[Development|Character Development]]
 
 ## Lexicon
 - [[Development|Lexicon development]]
