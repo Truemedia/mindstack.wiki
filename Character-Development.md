@@ -8,7 +8,7 @@ These are:
 Other optional fields may be provided, but will only be used in skill specific scenarios.
 
 ## Creating a character
-For simplicity we recommend creating the character as a JSON file, and feeding it into your data service with the relevant plugin ([Gatsby](https://www.npmjs.com/package/gatsby-transformer-json))
+For simplicity we recommend creating the character as a JSON file, and feeding it into your data service with the relevant plugin ([JSON transformer](https://www.npmjs.com/package/gatsby-transformer-json) for Gatsby, [File system](https://gridsome.org/plugins/source-filesystem/) for Gridsome)
 
 Using either of these plugins you should be able to get away with creating a file like this:
 ```js
