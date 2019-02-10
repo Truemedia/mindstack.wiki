@@ -1,3 +1,3 @@
-Welcome to the Lowbot wiki!
+Welcome to the Mind Stack wiki!
 
-See the [[Docs]] here
+[[See the Documenet here]]
