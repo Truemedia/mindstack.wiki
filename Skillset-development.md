@@ -1,7 +1,7 @@
 # Creating a skillset
 
 ## Prerequisites
-You will need a functioning Lowbot instance on your development machine using another skillset, to confirm that you have a bot instance ready to attach the skillset you are developing.
+You will need a functioning Mind stack instance on your development machine using another skillset, to confirm that you have a bot instance ready to attach the skillset you are developing.
 
 Also you will need a new git repo setup with the naming scheme being \<skillset-name\>**-skillset**
 <br />(eg [basic-skillset](https://www.npmjs.com/package/basic-skillset))
@@ -21,15 +21,15 @@ Data
 Code
 
 ## Tags (Skip if using generator)
-Make sure to include the following tags (if your skillset is [public](https://www.npmjs.com/search?q=lowbot%20skillset)) under the **keywords** section of your **package.json**:
+Make sure to include the following tags (if your skillset is [public](https://www.npmjs.com/search?q=mindstack%20skillset)) under the **keywords** section of your **package.json**:
 
-- lowbot
+- mindstack
 - skillset
 
 Example
 ```json
 "keywords": [
-    "lowbot",
+    "mindstack",
     "skillset"
   ],
 ```
