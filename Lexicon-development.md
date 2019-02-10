@@ -1,7 +1,7 @@
 # Creating a lexicon
 
 ## Prerequisites
-You will need a functioning Lowbot instance on your development machine, to confirm that you have a bot instance ready to attach the lexicon you are developing.
+You will need a functioning Mind Stack instance on your development machine, to confirm that you have a bot instance ready to attach the lexicon you are developing.
 
 Also you will need a new git repo setup with the naming scheme being \<lexicon-name\>-**lex**
 <br />(eg [salutation-lex](https://www.npmjs.com/package/salutation-lex))
