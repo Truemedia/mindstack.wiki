@@ -1,3 +1,3 @@
 Welcome to the Mind Stack wiki!
 
-[[See the Documenet here]]
+[See the Documentation here|Docs]
