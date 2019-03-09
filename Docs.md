@@ -37,3 +37,10 @@ Development for Mind Stack depends on the feature/s and functionality you want t
 - Existing skillsets
     - [Linked from docs](https://github.com/Truemedia/mindstack#skillsets)
     - [Tagged on npm](https://www.npmjs.com/search?q=mindstack%20skillset) 
+
+## Troubleshooting
+### Unable to run tensorflow
+If you get an error regarding AVX drivers it means your using a newer version of tensorflow which only works on newer intel chips (yeh so much for open source). You can still use the older version to get the same results simply do:
+```bash
+pip install tensorflow==1.5
+```
